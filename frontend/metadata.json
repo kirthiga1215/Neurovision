@@ -1,0 +1,7 @@
+{
+  "name": "NeuroVision AI",
+  "description": "A high-fidelity medical dashboard for detecting neuro-ophthalmological conditions like ADHD, stress, and nystagmus through advanced eye-tracking and neural analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

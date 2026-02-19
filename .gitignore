@@ -1,0 +1,29 @@
+# Virtual environments
+nv_env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights (large binary files)
+*.pth
+
+# Node modules
+node_modules/
+
+# Vite build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Env files
+.env
+.env.local
